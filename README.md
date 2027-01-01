@@ -13,7 +13,7 @@ your Home Screen. It works offline, and your log stays on your phone.
 
 ## Put it on your iPhone
 
-Open the app's address in Safari, tap Share, then Add to Home Screen. Log from the Home Screen app,
+Open <https://andresfib.github.io/gym-log/> in Safari, tap Share, then Add to Home Screen. Log from the Home Screen app,
 because it keeps its own log, separate from the page in Safari. Deleting the app deletes the log, so
 save a backup now and then.
 
@@ -35,6 +35,9 @@ npm run build    # makes dist/, the folder to host, with offline support
 | `app/js/actions.js` | What each button and field does                         |
 | `app/js/main.js`    | Starts the app, redraws, saves, and handles updates     |
 | `app/sw.js`         | Keeps the app available offline                         |
+
+Every push to `main` is tested and published to GitHub Pages. Phones offer the new version the next
+time the app opens.
 
 Each program and workout entry is saved as a separate record with the time it last changed, and
 deletions are recorded too. Backups are combined record by record with the newest winning, so sync
