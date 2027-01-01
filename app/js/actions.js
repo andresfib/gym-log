@@ -192,12 +192,12 @@ export const actions = {
     const { s, chosen } = state.sheet;
     const items = chosen.map((ex) => {
       const { kind } = exercise(ex);
-      const timed = kind === 'time';
+      const timed = kind === 'time' || kind === 'weight-time';
       return {
         ex,
         by: timed ? 'time' : 'reps',
         n: timed ? 30 : 10,
-        kg: kind === 'weight' ? 20 : null,
+        kg: kind.startsWith('weight') ? 20 : null,
       };
     });
     const groups = v === 'apart' ? items.map((i) => [i]) : [items];

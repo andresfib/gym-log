@@ -47,4 +47,5 @@ between devices can be added later without changing the format.
 
 - Exercise names and instructions: [free-exercise-db](https://github.com/yuhonas/free-exercise-db),
   released into the public domain. Its photos are not used, because their copyright is unclear.
+- More exercises, with our own instructions, are in `scripts/own-exercises.json`.
 - Fonts: [Barlow](https://github.com/jpt/barlow), under the [SIL Open Font License](app/fonts/OFL.txt).

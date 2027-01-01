@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import { GROUPS } from '../app/js/exercises.js';
 import * as m from '../app/js/model.js';
 
 const workout = (id, over = {}) => ({
@@ -161,8 +162,19 @@ test('a backup reads back, and bad files are refused or cleaned', () => {
   assert.ok(!JSON.stringify(read.records).includes('<'));
 });
 
-test('the exercise list has unique names and known kinds', () => {
-  const list = JSON.parse(readFileSync(new URL('../app/data/exercises.json', import.meta.url)));
-  assert.equal(new Set(list.map((x) => x.name)).size, list.length);
-  assert.ok(list.every((x) => ['weight', 'reps', 'time'].includes(x.kind) && x.muscle));
+const json = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url)));
+
+test('the exercise list has unique names, known kinds and groups, and all our own exercises', () => {
+  const list = json('../app/data/exercises.json');
+  const muscles = Object.values(GROUPS).flat();
+  assert.equal(new Set(list.map((x) => x.name.toLowerCase())).size, list.length);
+  for (const x of list) {
+    assert.ok(['weight', 'reps', 'time', 'weight-time'].includes(x.kind), x.name);
+    assert.ok(muscles.includes(x.muscle), x.name);
+  }
+  for (const own of json('../scripts/own-exercises.json'))
+    assert.deepEqual(
+      list.find((x) => x.name === own.name),
+      own,
+    );
 });
