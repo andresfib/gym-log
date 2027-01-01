@@ -1,0 +1,189 @@
+[
+  {
+    "name": "Suitcase Carry",
+    "muscle": "abdominals",
+    "equipment": "dumbbell",
+    "kind": "weight-time",
+    "level": "beginner",
+    "also": ["forearms", "traps", "glutes"],
+    "steps": [
+      "Stand tall with a dumbbell or kettlebell in one hand, arm straight at your side.",
+      "Brace your middle and walk slowly with even steps. Keep your shoulders level and do not lean towards or away from the weight.",
+      "Put the weight down with a flat back, then repeat with the other hand."
+    ]
+  },
+  {
+    "name": "Bird Dog",
+    "muscle": "lower back",
+    "equipment": "body weight",
+    "kind": "reps",
+    "level": "beginner",
+    "also": ["abdominals", "glutes"],
+    "steps": [
+      "Kneel on all fours with your hands under your shoulders and your knees under your hips.",
+      "Brace your middle, then reach one arm forward and the opposite leg back until both are in line with your body.",
+      "Pause without letting your lower back sag or your hips turn. Return slowly and switch sides."
+    ]
+  },
+  {
+    "name": "Half-Kneeling Pallof Press",
+    "muscle": "abdominals",
+    "equipment": "cable",
+    "kind": "weight",
+    "level": "beginner",
+    "also": ["glutes", "shoulders"],
+    "steps": [
+      "Set a cable at chest height. Kneel side-on to it, with the knee nearest the machine up and the other knee on the floor.",
+      "Hold the handle at your chest with both hands and squeeze the glute of the kneeling leg.",
+      "Press the handle straight out and hold for a moment, without letting the cable turn you. Bring it back to your chest.",
+      "Do all the reps, then face the other way and repeat."
+    ]
+  },
+  {
+    "name": "Half-Kneeling Cable Chop",
+    "muscle": "abdominals",
+    "equipment": "cable",
+    "kind": "weight",
+    "level": "intermediate",
+    "also": ["shoulders", "lats", "glutes"],
+    "steps": [
+      "Set a cable with a rope or bar above head height. Kneel side-on to it, with the knee nearest the machine on the floor and the other knee up.",
+      "Reach up and hold the attachment with both hands, chest tall.",
+      "Pull it down across your body towards the outside of your front hip. Keep your hips still and let your shoulders turn.",
+      "Return slowly along the same path. Finish the reps, then switch sides."
+    ]
+  },
+  {
+    "name": "Half-Kneeling Cable Lift",
+    "muscle": "abdominals",
+    "equipment": "cable",
+    "kind": "weight",
+    "level": "intermediate",
+    "also": ["shoulders", "glutes"],
+    "steps": [
+      "Set a cable with a rope or bar near the floor. Kneel side-on to it, with the knee nearest the machine up and the other knee on the floor.",
+      "Hold the attachment with both hands beside your front hip.",
+      "Pull it up across your body until your hands are above the far shoulder. Keep your hips still and your chest tall.",
+      "Lower it slowly along the same path. Finish the reps, then switch sides."
+    ]
+  },
+  {
+    "name": "Medicine Ball Rotational Throw",
+    "muscle": "abdominals",
+    "equipment": "medicine ball",
+    "kind": "weight",
+    "level": "intermediate",
+    "also": ["glutes", "shoulders"],
+    "steps": [
+      "Stand side-on to a solid wall, a step or two away, holding a medicine ball at waist height. Use a wall and ball made for throwing.",
+      "Turn away from the wall and load your back leg.",
+      "Push off that leg, turn your hips first and let your chest and arms follow as you throw the ball hard into the wall.",
+      "Reset before each throw so that every one is fast. Finish the reps, then switch sides."
+    ]
+  },
+  {
+    "name": "Two-Arm Kettlebell Swing",
+    "muscle": "glutes",
+    "equipment": "kettlebells",
+    "kind": "weight",
+    "level": "intermediate",
+    "also": ["hamstrings", "lower back", "abdominals"],
+    "steps": [
+      "Stand with your feet a little wider than your hips and the kettlebell on the floor in front of you. Hinge at the hips with a flat back and hold the handle with both hands.",
+      "Swing the kettlebell back between your legs, keeping your forearms close to your thighs.",
+      "Drive your hips forward to stand tall. Let the hips send the kettlebell up to about chest height, with loose arms.",
+      "Let it fall, hinge again and go straight into the next rep. Finish by setting it down in front of you with a flat back."
+    ]
+  },
+  {
+    "name": "Bulgarian Split Squat",
+    "muscle": "quadriceps",
+    "equipment": "dumbbell",
+    "kind": "weight",
+    "level": "intermediate",
+    "also": ["glutes", "hamstrings", "adductors"],
+    "steps": [
+      "Stand in front of a bench with a dumbbell in each hand. Rest the top of your back foot on the bench and set your front foot well ahead.",
+      "Lower straight down until your back knee is just above the floor. Keep your whole front foot on the floor.",
+      "Push through the front foot to stand up. Finish the reps, then switch legs."
+    ]
+  },
+  {
+    "name": "Single-Leg Romanian Deadlift",
+    "muscle": "hamstrings",
+    "equipment": "dumbbell",
+    "kind": "weight",
+    "level": "intermediate",
+    "also": ["glutes", "lower back"],
+    "steps": [
+      "Stand on one leg with that knee slightly bent and the dumbbells in front of your thighs.",
+      "Hinge at the hip and let the free leg travel back as your chest comes down. Keep your back flat and your hips square to the floor.",
+      "Stop when you feel a stretch in the back of the standing leg, then push your hips forward to stand tall. Finish the reps, then switch legs."
+    ]
+  },
+  {
+    "name": "Lateral Lunge",
+    "muscle": "adductors",
+    "equipment": "dumbbell",
+    "kind": "weight",
+    "level": "beginner",
+    "also": ["quadriceps", "glutes", "hamstrings"],
+    "steps": [
+      "Stand with your feet together and hold a dumbbell at your chest.",
+      "Take a wide step to one side. Sit your hips back over that foot and keep the other leg straight, both feet flat.",
+      "Push off the bent leg to return to the start. Finish the reps, then switch sides."
+    ]
+  },
+  {
+    "name": "Copenhagen Plank",
+    "muscle": "adductors",
+    "equipment": "body weight",
+    "kind": "time",
+    "level": "expert",
+    "also": ["abdominals"],
+    "steps": [
+      "Lie on your side with your forearm on the floor, elbow under your shoulder, and your top leg resting on a bench. For an easier version, rest the knee on the bench instead of the foot.",
+      "Press the top leg into the bench and lift your hips until your body is in a straight line.",
+      "Hold and keep breathing, without letting your hips drop or roll. Lower with control and switch sides."
+    ]
+  },
+  {
+    "name": "Open Book",
+    "muscle": "middle back",
+    "equipment": "body weight",
+    "kind": "reps",
+    "level": "beginner",
+    "also": ["chest", "shoulders"],
+    "steps": [
+      "Lie on your side with your hips and knees bent, knees together, and both arms straight out in front of you, palms touching.",
+      "Keep your knees down and together. Lift the top arm and open it across to the other side, following your hand with your eyes.",
+      "Breathe out and let your chest turn as far as it goes without forcing it. Return slowly. Finish the reps, then switch sides."
+    ]
+  },
+  {
+    "name": "90/90 Hip Switch",
+    "muscle": "glutes",
+    "equipment": "body weight",
+    "kind": "reps",
+    "level": "beginner",
+    "also": ["adductors", "abductors"],
+    "steps": [
+      "Sit on the floor with your knees bent, feet wider than your hips and your hands behind you for support.",
+      "Lower both knees to one side until each leg is bent at about a right angle.",
+      "Keep your heels on the floor, lift your knees and lower them to the other side. Sit tall and move slowly."
+    ]
+  },
+  {
+    "name": "Dead Hang",
+    "muscle": "forearms",
+    "equipment": "body weight",
+    "kind": "time",
+    "level": "beginner",
+    "also": ["lats", "shoulders"],
+    "steps": [
+      "Hold a pull-up bar with both hands about shoulder-width apart, palms facing away. Use a step to reach it if you need one.",
+      "Take your feet off the floor and hang with straight arms. Keep your shoulders gently active, not shrugged up to your ears.",
+      "Breathe steadily and hold. Step down before your grip gives way."
+    ]
+  }
+]
